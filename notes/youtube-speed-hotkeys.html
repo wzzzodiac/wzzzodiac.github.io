@@ -1,11 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171e20"><title>YouTube Speed Hotkeys | Field Notes | WZC</title><meta name="description" content="WZC: projects, experiments and field notes."><link rel="stylesheet" href="../bench.css?v=log-1"><link rel="stylesheet" href="notes-extra.css?v=0.53"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC<span>PERSONAL LAB</span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171e20"><title>YouTube Speed Hotkeys | Field Notes | WZC</title><meta name="description" content="WZC: projects, experiments and field notes."><link rel="stylesheet" href="../bench.css?v=log-1"><link rel="stylesheet" href="notes-extra.css?v=0.53"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC</a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
     <article class="tutorial-article reveal note-workbench">
       <header class="article-header panel material-panel material-showcase"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
         <a class="article-back" href="../field-notes.html"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 8H3M8 3 3 8l5 5"/></svg> FIELD NOTES</a>
 
-        <span class="notes-code">NOTE 004 // YOUTUBE / TAMPERMONKEY</span>
         <h1>YouTube playback hotkeys</h1>
-        <p>Use your keyboard to change speed, pause, skip or adjust the volume.</p>
 
       </header>
       <div class="note-reading-grid">
@@ -18,12 +16,12 @@
 
       <section class="article-step" id="note-step-1">
         <span class="step-number">01</span>
-        <div><h2>Install Tampermonkey</h2><p>Install Tampermonkey. In Opera, Chrome or Edge, open the extension settings. Turn on <strong>Allow UserScripts</strong> / <strong>UserScripts zulassen</strong> so the script can run.</p></div>
+        <div><h2>Install Tampermonkey</h2><p>In Opera, Chrome or Edge, enable <strong>Allow UserScripts</strong> / <strong>UserScripts zulassen</strong> in Tampermonkey’s extension settings.</p></div>
       </section>
 
       <section class="article-step" id="note-step-2">
         <span class="step-number">02</span>
-        <div><h2>Create a new userscript</h2><p>In Tampermonkey, choose <strong>Create a new script</strong> / <strong>Neues Skript erstellen</strong>. Replace everything with version <strong>2.2</strong> below, including the metadata header. For updates, replace the whole script and disable older copies.</p>
+        <div><h2>Create a new userscript</h2><p>In Tampermonkey, choose <strong>Create a new script</strong> / <strong>Neues Skript erstellen</strong>. Paste the full <strong>2.2</strong> script below, including the metadata header, over the existing code. Disable older copies.</p>
 <pre class="code-scroll"><code>// ==UserScript==
 // @name         YouTube Speed Hotkeys Fixed
 // @version      2.2
@@ -273,7 +271,7 @@
 
       <section class="article-step" id="note-step-3">
         <span class="step-number">03</span>
-        <div><h2>Save and reload YouTube</h2><p>Press <strong>Ctrl + S</strong>. Reload YouTube and play a video. Press <code>-</code> or <code>+</code>. The <strong>YT 2.2</strong> badge shows the volume you asked for. It checks YouTube’s volume and slider when available. It also tells you if it can’t reach the player controls.</p></div>
+        <div><h2>Save and reload YouTube</h2><p>Press <strong>Ctrl + S</strong>, reload YouTube and play a video. Try <code>-</code> or <code>+</code>. The <strong>YT 2.2</strong> badge shows the requested volume, checks the player and slider when available, and warns if it can’t reach the controls.</p></div>
       </section>
 
       <section id="note-summary" class="article-checklist material-panel material-card"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
@@ -283,7 +281,7 @@
           <li><code>5</code> → pause. <code>6</code> → resume.</li>
           <li><code>7</code> → back 10 seconds. <code>9</code> → forward 10 seconds.</li>
           <li><code>8</code> → forward 1 minute. <code>0</code> → back 1 minute.</li>
-          <li><code>-</code> / <code>+</code> (or <code>=</code>) → lower / raise volume: 1 percentage point per step in the 0–10% range, 10 points above it. At zero, the player is muted; raising volume unmutes it.</li>
+          <li><code>-</code> / <code>+</code> (or <code>=</code>) → change volume by 1 percentage point from 0–10% and 10 points above that. Zero mutes the player. Raising the volume unmutes it.</li>
           <li>Typing fields, IME input and shortcuts with Ctrl, Alt or Command are ignored.</li>
         </ul>
       </section>

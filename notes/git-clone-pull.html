@@ -1,11 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171e20"><title>Git clone &amp; pull | Field Notes | WZC</title><meta name="description" content="WZC: projects, experiments and field notes."><link rel="stylesheet" href="../bench.css?v=log-1"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC<span>PERSONAL LAB</span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171e20"><title>Git clone &amp; pull | Field Notes | WZC</title><meta name="description" content="WZC: projects, experiments and field notes."><link rel="stylesheet" href="../bench.css?v=log-1"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC</a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
       <article class="tutorial-article reveal note-workbench">
       <header class="article-header panel material-panel material-showcase"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
         <a class="article-back" href="category-web-github.html"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 8H3M8 3 3 8l5 5"/></svg> WEB & GITHUB</a>
 
-          <span class="notes-code">NOTE 002 // GIT</span>
           <h1>Clone a repository and pull updates</h1>
-          <p>Download a GitHub project once. Get updates in the same folder.</p>
 
       </header>
       <div class="note-reading-grid">
@@ -20,9 +18,9 @@
           <span class="step-number">01</span>
           <div>
             <h2>Clone once</h2>
-            <p>In PowerShell, go to the folder where you want to keep the project.</p>
+            <p>In PowerShell, choose where to save the project.</p>
             <pre><code>cd "C:\path\where\you\want\it"</code></pre>
-            <p>On GitHub, open the repository. Choose <strong>Code</strong> → <strong>HTTPS</strong> and copy the URL. Use it here.</p>
+            <p>Copy the URL from <strong>Code</strong> → <strong>HTTPS</strong> on GitHub.</p>
             <pre><code>git clone https://github.com/OWNER/REPOSITORY.git</code></pre>
             <p>Git creates a folder for the project.</p>
           </div>
@@ -32,9 +30,8 @@
           <span class="step-number">02</span>
           <div>
             <h2>Get updates</h2>
-            <p>Open PowerShell in that folder or go there with this command.</p>
+            <p>Open the project folder in PowerShell.</p>
             <pre><code>cd "C:\path\to\REPOSITORY"</code></pre>
-            <p>Run this command to update your copy.</p>
             <pre><code>git pull</code></pre>
           </div>
         </section>
@@ -43,9 +40,9 @@
           <span class="step-number">03</span>
           <div>
             <h2>Private repositories</h2>
-            <p>You need access to the repository. Use the same HTTPS command.</p>
+            <p>Use the same command with an account that has access.</p>
             <pre><code>git clone https://github.com/OWNER/REPOSITORY.git</code></pre>
-            <p>If a browser opens, sign in with the GitHub account that has access. Allow Git to continue. Windows usually remembers your login.</p>
+            <p>If prompted, sign in through your browser and allow Git to continue. Windows usually remembers your login.</p>
           </div>
         </section>
 
@@ -59,8 +56,8 @@
             <pre><code>GitHub.com
 HTTPS
 Login with a web browser</code></pre>
-            <p>Sign in on the web and allow GitHub CLI. Go back to PowerShell and run the clone command again.</p>
-            <p>If PowerShell can’t find <code>gh</code>, install GitHub CLI from <strong>cli.github.com</strong>. Run <code>gh auth login</code> again.</p>
+            <p>Authorize GitHub CLI in your browser, then retry the command in PowerShell.</p>
+            <p>If <code>gh</code> is missing, install GitHub CLI from <strong>cli.github.com</strong> and retry <code>gh auth login</code>.</p>
           </div>
         </section>
 
@@ -68,7 +65,7 @@ Login with a web browser</code></pre>
           <span class="step-number">05</span>
           <div>
             <h2>Passwords in the terminal</h2>
-            <p>GitHub does not accept the normal account password for Git operations over HTTPS. Use the browser login / Git Credential Manager or <code>gh auth login</code>.</p>
+            <p>GitHub rejects account passwords over HTTPS. Sign in through Git Credential Manager or <code>gh auth login</code>.</p>
           </div>
         </section>
 

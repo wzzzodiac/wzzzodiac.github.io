@@ -2,14 +2,12 @@
     .instagram-download { display:inline-flex; align-items:center; min-height:44px; padding:10px 16px; border:1px solid currentColor; color:inherit; font-family:var(--mono); font-size:12px; font-weight:700; text-decoration:none; }
     .instagram-download:hover { text-decoration:underline; }
     #windows-download p strong { display:inline; font:inherit; font-weight:700; letter-spacing:normal; text-transform:none; }
-  </style><link rel="stylesheet" href="notes-extra.css?v=hub-2"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC<span>PERSONAL LAB</span></a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
+  </style><link rel="stylesheet" href="notes-extra.css?v=hub-2"><link rel="shortcut icon" href="../assets/hub-icons/github-profile.ico?v=32dca47b7b" type="image/x-icon"><link rel="icon" href="../assets/hub-icons/github-profile-32.png?v=32dca47b7b" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="../assets/hub-icons/github-profile-180.png?v=32dca47b7b" sizes="180x180"></head><body class="bench-site notes-surface"><a class="skip" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="../index.html" aria-label="WZC Personal Lab: Home">WZC</a><nav aria-label="Main navigation"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../log.html">Log</a><a href="../field-notes.html" aria-current="page">Field Notes</a><a href="../contact.html">Contact</a><a href="https://github.com/wzzzodiac" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"/></svg></span><span class="sr-only"> (new tab)</span></a></nav></header><main id="main-content" tabindex="-1" class="main article-main">
     <article class="tutorial-article reveal note-workbench">
       <header class="article-header panel material-panel material-showcase"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
         <a class="article-back" href="../field-notes.html"><svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 8H3M8 3 3 8l5 5"/></svg> FIELD NOTES</a>
 
-        <span class="notes-code">NOTE 003 // INSTAGRAM / BROWSER CONSOLE</span>
         <h1>Instagram Unfollowers</h1>
-        <p>See who doesn’t follow you back and who’s missing since your last scan. The tool is in English and shows 20 accounts per page with photos.</p>
 
       </header>
       <div class="note-reading-grid">
@@ -23,19 +21,19 @@
       <div class="article-callout" id="windows-download">
         <strong>Windows shortcut</strong>
         <p><a class="instagram-download" href="downloads/instagram-unfollowers-windows.zip?v=0.1.1" download>DOWNLOAD WINDOWS ZIP <svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8l5 5 5-5"/></svg></a></p>
-        <p>Choose <strong>Extract all</strong>. Double-click <code>Open Instagram Unfollowers.bat</code>. It opens Instagram in your default browser and copies the script. Follow the steps below.</p>
-        <p>Keep the launcher, script and <code>START HERE.txt</code> together. No install needed.</p>
+        <p>Choose <strong>Extract all</strong> and double-click <code>Open Instagram Unfollowers.bat</code> to open Instagram and copy the script.</p>
+        <p>Keep the launcher, script and <code>START HERE.txt</code> together. No installation needed.</p>
       </div>
 
       <div class="article-callout warning-callout">
-        <strong>Read-only / your signed-in account</strong>
-        <p>This version cannot follow or unfollow anyone. It only reads follower lists after you press RUN, keeping pauses between requests. Whitelists and scan dates are saved in your browser, separately for each signed-in account. Instagram can change or limit these requests.</p>
-        <p>Profile photos load from Instagram's image servers; initials appear if a photo is unavailable. Updating from an older version? Close its panel, paste this script and run a scan to load photos. Your saved whitelist and scan history are kept.</p>
+        <strong>Read-only access</strong>
+        <p>The script cannot follow or unfollow anyone. It reads your lists only after you press RUN and pauses between requests. Instagram may change or limit these requests. Your browser saves a separate whitelist and scan history for each account.</p>
+        <p>Each page shows 20 accounts with photos from Instagram or initials if no photo loads. Updating keeps your whitelist and history.</p>
       </div>
 
       <section class="article-step" id="note-step-1">
         <span class="step-number">01</span>
-        <div><h2>Open your profile</h2><p>Sign in to your own account. Go to <strong>Instagram → Profile</strong>.</p></div>
+        <div><h2>Open your profile</h2><p>Sign in to your own account and open <strong>Instagram → Profile</strong>.</p></div>
       </section>
 
       <section class="article-step" id="note-step-2">
@@ -45,10 +43,10 @@
 
       <section class="article-step" id="note-step-3">
         <span class="step-number">03</span>
-        <div><h2>Paste the script</h2><p>Close any older panel first. The Windows launcher copies the script for you. Otherwise, open the box below and click <strong>COPY CODE</strong>. In the Instagram console, press <strong>Ctrl+V</strong>, then <strong>Enter</strong>.</p>
+        <div><h2>Paste the script</h2><p>Close any older panel. If you skipped the Windows launcher, open the script below and click <strong>COPY CODE</strong>. In the console, press <strong>Ctrl+V</strong>, then <strong>Enter</strong>.</p>
 
           <details class="code-disclosure">
-            <summary>SHOW FULL SCRIPT // vertically scrollable code box</summary>
+            <summary>Show script</summary>
             <div class="code-box-tools">
               <span id="codeLoadState">loading code…</span>
               <button id="copyInstagramCode" type="button" disabled>COPY CODE</button>
@@ -66,7 +64,7 @@
       <section id="note-summary" class="article-checklist material-panel material-card"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
         <h2>Scan history</h2>
           <ul>
-            <li>The first scan saves your list. Complete a second scan to see changes.</li>
+            <li>Complete two scans to see changes.</li>
             <li>Use the same browser profile to keep your history and whitelist.</li>
           </ul>
       </section>
@@ -103,7 +101,7 @@
         } catch (_) {
           box.focus();
           box.select();
-          copy.textContent = 'SELECTED — CTRL+C';
+          copy.textContent = 'Press Ctrl+C';
         }
       });
     })();

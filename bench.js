@@ -34,5 +34,5 @@ if(audio&&toggle){
  const tick=()=>{sync();if(!audio.paused&&!audio.ended)frame=requestAnimationFrame(tick)};
  toggle.addEventListener('click',async()=>{if(!audio.paused){audio.pause();return}try{await audio.play();status.textContent=''}catch{status.className='audio-error';status.textContent='Playback could not start. Please try again.';sync()}});
  audio.addEventListener('play',()=>{stop();tick()});audio.addEventListener('pause',()=>{stop();sync()});audio.addEventListener('ended',()=>{stop();audio.currentTime=0;sync()});audio.addEventListener('timeupdate',sync);audio.addEventListener('loadedmetadata',sync);audio.addEventListener('durationchange',sync);
- audio.addEventListener('error',()=>{stop();toggle.disabled=true;status.className='audio-error';status.textContent='Welcome audio is unavailable. You can keep exploring the lab.';sync()});window.addEventListener('pagehide',()=>{audio.pause();stop()});sync();
+ audio.addEventListener('error',()=>{stop();toggle.disabled=true;status.className='audio-error';status.textContent='Audio unavailable.';sync()});window.addEventListener('pagehide',()=>{audio.pause();stop()});sync();
 }
