@@ -2,7 +2,7 @@ HUB #2 - OFFICIAL VISUAL DIRECTION
 
 STATUS
 ------
-Concept approved by Walter on 15 Sep 2026.
+Concept approved by wzodiac on 15 Sep 2026.
 This folder is a non-deployed starting point for Codex. Nothing here should replace the live hub until explicitly requested.
 
 CORE LOOK

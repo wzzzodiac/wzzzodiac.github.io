@@ -1,6 +1,6 @@
 # Complete reference templates — corrective rebuild
 
-Walter requested three genuinely different visual systems after the first shared-DOM additions remained too similar. Complete template reuse was explicitly authorized. The following official template pages and their live demos were opened and visually inspected; their downloadable HTML/CSS was retrieved and adapted, with retained licensing and visible attribution.
+wzodiac requested three genuinely different visual systems after the first shared-DOM additions remained too similar. Complete template reuse was explicitly authorized. The following official template pages and their live demos were opened and visually inspected; their downloadable HTML/CSS was retrieved and adapted, with retained licensing and visible attribution.
 
 | Adaptation | Primary source | What is actually reused and changed |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ The first-pass work below is preserved as a historical experiment, not the curre
 
 # Historical first-pass motion editions
 
-Brief: keep the feline content and functions, but explore three distinctly expressive compositions. Walter delegated design selection and publication; no intermediate sketch approval was required. The original five editions and prior trial evidence remain.
+Brief: keep the feline content and functions, but explore three distinctly expressive compositions. wzodiac delegated design selection and publication; no intermediate sketch approval was required. The original five editions and prior trial evidence remain.
 
 | Edition | Composition | Focal interaction |
 | --- | --- | --- |
