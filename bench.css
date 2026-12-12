@@ -56,6 +56,14 @@
 html[data-motion=off] .drawer .project-preview img{transition:none;transform:none!important}
 @media(min-width:701px) and (max-width:1000px){.inventory .project-preview{width:90px}}
 
+.projects-page .page-intro { padding-block: 34px 24px }
+.projects-page .page-intro h1 { margin: 0 }
+.projects-page .catalog-tools { padding-block: 16px; gap: 12px 24px; align-items: center }
+.projects-page input[type=search] { margin-top: 0 }
+.projects-page .filter-options { min-width: 0 }
+.projects-page .catalog-status { padding-block: 12px }
+.projects-page .catalogue .drawer { padding-block: 16px; row-gap: 6px }
+
 .log-page {
   max-width: 800px;
   margin-bottom: 56px;

@@ -5,87 +5,79 @@
 
           <span class="notes-code">NOTE 002 // GIT</span>
           <h1>Clone a repository and pull updates</h1>
-          <p>The short workflow for downloading a GitHub repository once and keeping the local folder updated later.</p>
+          <p>Download a GitHub project once. Get updates in the same folder.</p>
 
       </header>
       <div class="note-reading-grid">
         <details class="note-outline panel material-panel material-status">
           <summary>In this note</summary>
-          <nav aria-label="In this note"><a href="#note-step-1"><span aria-hidden="true">01</span><span>First time: clone the repository</span></a><a href="#note-step-2"><span aria-hidden="true">02</span><span>Later: pull the newest changes</span></a><a href="#note-step-3"><span aria-hidden="true">03</span><span>If the repository is private</span></a><a href="#note-step-4"><span aria-hidden="true">04</span><span>If the browser login does not appear or authentication fails</span></a><a href="#note-step-5"><span aria-hidden="true">05</span><span>Do not use your normal GitHub password in the terminal</span></a><a class="note-summary-link" href="#note-summary">Summary <svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8l5 5 5-5"/></svg></a></nav>
+          <nav aria-label="In this note"><a href="#note-step-1"><span aria-hidden="true">01</span><span>Clone once</span></a><a href="#note-step-2"><span aria-hidden="true">02</span><span>Get updates</span></a><a href="#note-step-3"><span aria-hidden="true">03</span><span>Private repositories</span></a><a href="#note-step-4"><span aria-hidden="true">04</span><span>If you can’t sign in</span></a><a href="#note-step-5"><span aria-hidden="true">05</span><span>Passwords in the terminal</span></a><a class="note-summary-link" href="#note-summary">Commands <svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8l5 5 5-5"/></svg></a></nav>
         </details>
         <div class="note-body panel material-panel material-showcase"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
 
 
-        <div class="article-callout">
-          <strong>Remember</strong>
-          <p><code>git clone</code> = first download. <code>git pull</code> = update the copy you already cloned.</p>
-        </div>
-
         <section class="article-step" id="note-step-1">
           <span class="step-number">01</span>
           <div>
-            <h2>First time: clone the repository</h2>
-            <p>Open PowerShell and go to the folder where the repository should be stored.</p>
+            <h2>Clone once</h2>
+            <p>In PowerShell, go to the folder where you want to keep the project.</p>
             <pre><code>cd "C:\path\where\you\want\it"</code></pre>
-            <p>On GitHub, open the repository, press <strong>Code</strong>, select <strong>HTTPS</strong> and copy the URL. Then run:</p>
+            <p>On GitHub, open the repository. Choose <strong>Code</strong> → <strong>HTTPS</strong> and copy the URL. Use it here.</p>
             <pre><code>git clone https://github.com/OWNER/REPOSITORY.git</code></pre>
-            <p>Git creates a new folder containing the entire repository.</p>
+            <p>Git creates a folder for the project.</p>
           </div>
         </section>
 
         <section class="article-step" id="note-step-2">
           <span class="step-number">02</span>
           <div>
-            <h2>Later: pull the newest changes</h2>
-            <p>Open PowerShell inside the cloned repository folder, or move into it:</p>
+            <h2>Get updates</h2>
+            <p>Open PowerShell in that folder or go there with this command.</p>
             <pre><code>cd "C:\path\to\REPOSITORY"</code></pre>
-            <p>Then run:</p>
+            <p>Run this command to update your copy.</p>
             <pre><code>git pull</code></pre>
-            <p>Git downloads the newest changes into that local folder. Do not clone the repository again every time.</p>
           </div>
         </section>
 
         <section class="article-step" id="note-step-3">
           <span class="step-number">03</span>
           <div>
-            <h2>If the repository is private</h2>
-            <p>Your GitHub account must have access to the repository. Start by running the normal HTTPS clone command:</p>
+            <h2>Private repositories</h2>
+            <p>You need access to the repository. Use the same HTTPS command.</p>
             <pre><code>git clone https://github.com/OWNER/REPOSITORY.git</code></pre>
-            <p>If Git opens a browser login, sign in to the GitHub account that has access and authorize Git. After that, cloning continues normally and Windows usually remembers the login for future pulls.</p>
+            <p>If a browser opens, sign in with the GitHub account that has access. Allow Git to continue. Windows usually remembers your login.</p>
           </div>
         </section>
 
         <section class="article-step" id="note-step-4">
           <span class="step-number">04</span>
           <div>
-            <h2>If the browser login does not appear or authentication fails</h2>
-            <p>Use GitHub CLI to authenticate once:</p>
+            <h2>If you can’t sign in</h2>
+            <p>Sign in with GitHub CLI.</p>
             <pre><code>gh auth login</code></pre>
-            <p>Select these options:</p>
+            <p>Choose these options.</p>
             <pre><code>GitHub.com
 HTTPS
 Login with a web browser</code></pre>
-            <p>Follow the browser login, authorize GitHub CLI, return to PowerShell and run the clone command again.</p>
-            <p>If PowerShell says <code>gh</code> is not recognized, install GitHub CLI first from <strong>cli.github.com</strong>, then repeat <code>gh auth login</code>.</p>
+            <p>Sign in on the web and allow GitHub CLI. Go back to PowerShell and run the clone command again.</p>
+            <p>If PowerShell can’t find <code>gh</code>, install GitHub CLI from <strong>cli.github.com</strong>. Run <code>gh auth login</code> again.</p>
           </div>
         </section>
 
         <section class="article-step" id="note-step-5">
           <span class="step-number">05</span>
           <div>
-            <h2>Do not use your normal GitHub password in the terminal</h2>
+            <h2>Passwords in the terminal</h2>
             <p>GitHub does not accept the normal account password for Git operations over HTTPS. Use the browser login / Git Credential Manager or <code>gh auth login</code>.</p>
           </div>
         </section>
 
         <section id="note-summary" class="article-checklist material-panel material-card"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
-          <h2>Quick version</h2>
+          <h2>Commands</h2>
           <ul>
-            <li>First download: <code>git clone REPOSITORY-URL</code>.</li>
-            <li>Future updates: open the cloned folder and run <code>git pull</code>.</li>
-            <li>Private repo: log in with the GitHub account that has access.</li>
-            <li>If normal login fails: <code>gh auth login</code> → GitHub.com → HTTPS → web browser.</li>
-            <li>After successful authentication, future pulls normally do not ask again.</li>
+            <li>First download · <code>git clone REPOSITORY-URL</code></li>
+            <li>Updates · <code>git pull</code> in the project folder</li>
+            <li>Login help · <code>gh auth login</code></li>
           </ul>
         </section>
 

@@ -5,30 +5,25 @@
 
         <span class="notes-code">NOTE 004 // YOUTUBE / TAMPERMONKEY</span>
         <h1>YouTube playback hotkeys</h1>
-        <p>A small Tampermonkey userscript for fixed 1×–4× playback, pause and resume, time jumps and adaptive volume steps.</p>
+        <p>Use your keyboard to change speed, pause, skip or adjust the volume.</p>
 
       </header>
       <div class="note-reading-grid">
         <details class="note-outline panel material-panel material-status">
           <summary>In this note</summary>
-          <nav aria-label="In this note"><a href="#note-step-1"><span aria-hidden="true">01</span><span>Install Tampermonkey</span></a><a href="#note-step-2"><span aria-hidden="true">02</span><span>Create a new userscript</span></a><a href="#note-step-3"><span aria-hidden="true">03</span><span>Save and reload YouTube</span></a><a class="note-summary-link" href="#note-summary">Summary <svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8l5 5 5-5"/></svg></a></nav>
+          <nav aria-label="In this note"><a href="#note-step-1"><span aria-hidden="true">01</span><span>Install Tampermonkey</span></a><a href="#note-step-2"><span aria-hidden="true">02</span><span>Create a new userscript</span></a><a href="#note-step-3"><span aria-hidden="true">03</span><span>Save and reload YouTube</span></a><a class="note-summary-link" href="#note-summary">Hotkeys <svg class="ui-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3v10M3 8l5 5 5-5"/></svg></a></nav>
         </details>
         <div class="note-body panel material-panel material-showcase"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
 
 
-      <div class="article-callout">
-        <strong>What this solves</strong>
-        <p>Control the current YouTube video from the keyboard, with smaller volume steps near silence. The hotkeys are ignored while you are typing in search, comments or other text fields.</p>
-      </div>
-
       <section class="article-step" id="note-step-1">
         <span class="step-number">01</span>
-        <div><h2>Install Tampermonkey</h2><p>Install the Tampermonkey browser extension. In Opera, Chrome or Edge, open the extension settings and make sure <strong>Allow UserScripts</strong> / <strong>UserScripts zulassen</strong> is enabled. Without that switch, the userscript will not run.</p></div>
+        <div><h2>Install Tampermonkey</h2><p>Install Tampermonkey. In Opera, Chrome or Edge, open the extension settings. Turn on <strong>Allow UserScripts</strong> / <strong>UserScripts zulassen</strong> so the script can run.</p></div>
       </section>
 
       <section class="article-step" id="note-step-2">
         <span class="step-number">02</span>
-        <div><h2>Create a new userscript</h2><p>Open Tampermonkey and choose <strong>Create a new script</strong> / <strong>Neues Skript erstellen</strong>. Replace the entire editor content with version <strong>2.2</strong> below, including its metadata header. If you are updating an existing script, replace its full contents and disable any older duplicate copies.</p>
+        <div><h2>Create a new userscript</h2><p>In Tampermonkey, choose <strong>Create a new script</strong> / <strong>Neues Skript erstellen</strong>. Replace everything with version <strong>2.2</strong> below, including the metadata header. For updates, replace the whole script and disable older copies.</p>
 <pre class="code-scroll"><code>// ==UserScript==
 // @name         YouTube Speed Hotkeys Fixed
 // @version      2.2
@@ -278,22 +273,16 @@
 
       <section class="article-step" id="note-step-3">
         <span class="step-number">03</span>
-        <div><h2>Save and reload YouTube</h2><p>Save the userscript with <strong>Ctrl + S</strong>. Reload YouTube, then start a video. Use <code>-</code> or <code>+</code> to check the <strong>YT 2.2</strong> status badge: it shows the requested volume and checks YouTube’s reported volume and its slider when available. If the player controls cannot be reached, the badge reports the problem.</p></div>
+        <div><h2>Save and reload YouTube</h2><p>Press <strong>Ctrl + S</strong>. Reload YouTube and play a video. Press <code>-</code> or <code>+</code>. The <strong>YT 2.2</strong> badge shows the volume you asked for. It checks YouTube’s volume and slider when available. It also tells you if it can’t reach the player controls.</p></div>
       </section>
 
       <section id="note-summary" class="article-checklist material-panel material-card"><div class="surface-coat" aria-hidden="true"><span class="surface-reflection"></span></div>
         <h2>Hotkeys</h2>
         <ul>
-          <li><code>1</code> → normal 1× playback.</li>
-          <li><code>2</code> → fixed 2× playback.</li>
-          <li><code>3</code> → fixed 3× playback.</li>
-          <li><code>4</code> → fixed 4× playback.</li>
-          <li><code>5</code> → pause.</li>
-          <li><code>6</code> → resume playback.</li>
-          <li><code>7</code> → back 10 seconds.</li>
-          <li><code>8</code> → forward 1 minute.</li>
-          <li><code>9</code> → forward 10 seconds.</li>
-          <li><code>0</code> → back 1 minute.</li>
+          <li><code>1</code>, <code>2</code>, <code>3</code>, <code>4</code> → set speed to 1×, 2×, 3× or 4×.</li>
+          <li><code>5</code> → pause. <code>6</code> → resume.</li>
+          <li><code>7</code> → back 10 seconds. <code>9</code> → forward 10 seconds.</li>
+          <li><code>8</code> → forward 1 minute. <code>0</code> → back 1 minute.</li>
           <li><code>-</code> / <code>+</code> (or <code>=</code>) → lower / raise volume: 1 percentage point per step in the 0–10% range, 10 points above it. At zero, the player is muted; raising volume unmutes it.</li>
           <li>Typing fields, IME input and shortcuts with Ctrl, Alt or Command are ignored.</li>
         </ul>

@@ -9,14 +9,14 @@ syncMotion();motionPreference.addEventListener('change',syncMotion);
 motionControl?.addEventListener('click',()=>{motionOff=!motionOff;try{localStorage.setItem('wzc-motion',motionOff?'off':'on')}catch{}syncMotion()});
 const outline=document.querySelector('.note-outline');if(outline&&matchMedia('(min-width: 701px)').matches)outline.open=true;
 
-// Static catalogue stays fully readable without JavaScript. Enhancement uses only DOM text.
+// The catalogue also works without JavaScript. Keep technical terms searchable.
 const form=document.querySelector('.catalog-tools');
 if(form){
  const search=document.getElementById('projectSearch');const buttons=[...document.querySelectorAll('[data-filter]')];const rows=[...document.querySelectorAll('.catalogue .drawer')];const count=document.getElementById('resultCount');const empty=document.querySelector('.empty-state');
  const normalize=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
- const searchable=new Map(rows.map(row=>[row,normalize(row.textContent)]));let category='All';
+ const searchable=new Map(rows.map(row=>[row,normalize(row.textContent+' '+(row.dataset.keywords||''))]));let category='All';
  const params=new URLSearchParams(location.search);if(buttons.some(b=>b.dataset.filter===params.get('category')))category=params.get('category');search.value=params.get('q')||'';
- const apply=(write=true)=>{const query=normalize(search.value);let shown=0;for(const row of rows){const visible=(category==='All'||row.dataset.category===category)&&searchable.get(row).includes(query);row.hidden=!visible;if(visible)shown++}buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===category)));count.textContent=`${shown} of ${rows.length} experiments${category==='All'?'':` · ${category}`}`;empty.hidden=shown!==0;if(write){const url=new URL(location.href);url.search='';if(category!=='All')url.searchParams.set('category',category);if(search.value.trim())url.searchParams.set('q',search.value.trim());url.hash='';try{history.replaceState(null,'',url)}catch{}}};
+ const apply=(write=true)=>{const query=normalize(search.value);let shown=0;for(const row of rows){const visible=(category==='All'||row.dataset.category===category)&&searchable.get(row).includes(query);row.hidden=!visible;if(visible)shown++}buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===category)));count.textContent=`${shown} project${shown===1?'':'s'}`;empty.hidden=shown!==0;if(write){const url=new URL(location.href);url.search='';if(category!=='All')url.searchParams.set('category',category);if(search.value.trim())url.searchParams.set('q',search.value.trim());url.hash='';try{history.replaceState(null,'',url)}catch{}}};
  form.hidden=false;form.addEventListener('submit',e=>{e.preventDefault();apply()});search.addEventListener('input',()=>apply());buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;apply()}));
  document.getElementById('resetFilters').addEventListener('click',()=>{category='All';search.value='';apply();search.focus()});
  const revealHash=()=>{let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}if(rows.some(row=>row.id===id)){category='All';search.value='';apply(false);document.getElementById(id).scrollIntoView({behavior:'auto',block:'center'})}};
