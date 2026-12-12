@@ -1,9 +1,91 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101516"><meta name="description" content="An imaginary archive of devices we no longer carry."><title>Out of Service | Visual Playground</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../worlds.css?v=20261212"><link rel="stylesheet" href="archivo.css?v=en-20261108"><script src="../worlds.js?v=en-20261108" defer></script><script src="archivo.js?v=20261212" defer></script></head><body><a class="skip" href="#main">Skip to content</a><div class="archive">
-<header class="archive-head"><a class="wordmark" href="#main">O<span aria-hidden="true">/</span>S <small>OUT OF<br>SERVICE</small></a><span class="micro">Pocket archive<br>Imaginary devices / 003</span><div class="utility"><a href="../">← Collection</a><button class="motion-button" data-motion-toggle aria-pressed="true">Motion: on</button></div></header>
-<main id="main"><div class="title-row"><h1>The battery<br><em>died.</em></h1><span class="archive-stamp" aria-hidden="true">DO NOT<br>DISCARD<br>↗</span></div>
-<div class="archive-tabs" role="tablist" aria-label="Archive devices"><button role="tab" aria-selected="true" aria-controls="device-panel" id="tab-md" data-device="md">01 / MiniDisc</button><button role="tab" aria-selected="false" aria-controls="device-panel" id="tab-pager" data-device="pager" tabindex="-1">02 / Pager</button><button role="tab" aria-selected="false" aria-controls="device-panel" id="tab-camera" data-device="camera" tabindex="-1">03 / Compact</button></div>
-<section class="device-panel" id="device-panel" role="tabpanel" aria-labelledby="tab-md"><div class="workbench"><div class="bench-corner"><span id="object-number">OBJECT 001</span><span>INSPECTION VIEW</span></div><div class="device-stage" id="device-stage" role="img" aria-label="Silver MiniDisc player with separable illustrated layers"><div class="device active" data-art="md"></div><div class="device" data-art="pager" hidden></div><div class="device" data-art="camera" hidden></div></div><div class="bench-bottom"><span id="view-state" role="status">ASSEMBLED</span><span class="scale-mark" aria-hidden="true">└─────┴─────┴─────┘</span></div></div>
-<aside class="object-card"><span class="micro" id="device-category">Portable audio</span><h2 id="device-name">MD-01</h2><table><caption class="micro">Archive record</caption><tbody id="device-facts"><tr><th scope="row">Medium</th><td>A tiny disc</td></tr><tr><th scope="row">Ritual</th><td>Recording a mixtape</td></tr><tr><th scope="row">Missing</th><td>The cable</td></tr></tbody></table><div class="device-controls"><button id="explode" aria-pressed="false">Take apart <span>↗</span></button><button id="power" aria-pressed="false">Power on <span>⏻</span></button></div><p class="device-message" id="device-message" role="status"></p></aside></section>
-</main>
-<footer class="site-foot"><span>O/S</span><div class="links"><button class="credits-button" data-modal="credits">References and drawings</button><a href="../">Back to the collection ↗</a></div></footer></div>
-<dialog class="modal credits" id="credits" aria-labelledby="credits-title"><div class="modal-head"><button class="close-button" data-close aria-label="Close credits">×</button></div><div class="modal-body"><h2 id="credits-title">Sources</h2><p>Visual reference: <a href="https://teenage.engineering/" target="_blank" rel="noreferrer">Teenage Engineering</a>, via <a href="https://www.siteinspire.com/website/3102-teenage-engineering-od-11" target="_blank" rel="noreferrer">Siteinspire</a>.</p><p>Original fictional devices and SVG illustrations by Cauce.</p><p>Local fonts: Syne and Space Mono, with their <a href="../../cats/templates/fonts/syne/OFL.txt">OFL licenses</a>.</p></div></dialog><noscript><p class="no-script">Enable JavaScript to inspect the devices.</p></noscript></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e9e9e5">
+  <meta name="description" content="Inspect three imaginary portable devices, switch them on and take them apart.">
+  <title>Out of Service | Visual Playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../worlds.css?v=20261212">
+  <link rel="stylesheet" href="archivo.css?v=20261212b">
+  <script src="../worlds.js?v=en-20261108" defer></script>
+  <script src="archivo.js?v=20261212b" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="archive">
+  <header class="archive-head">
+    <h1>
+      <svg viewBox="0 0 62 32" width="62" height="32" aria-hidden="true">
+        <path fill="currentColor" fill-rule="evenodd" d="M16 0a16 16 0 1 0 0 32h6L37 0Zm1 10h4l-6 12a6 6 0 0 1 2-12ZM40 0 25 32h22a15 15 0 0 0 15-15V13H46l2-4h14V0ZM39 23l2-4h10l-2 4Z"/>
+      </svg>
+      Out of Service
+    </h1>
+    <div class="utility">
+      <button class="credits-button" data-modal="credits">Sources</button>
+      <button class="motion-button" data-motion-toggle aria-pressed="true">Motion: on</button>
+      <a href="../"><span aria-hidden="true">↖</span> Collection</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <nav class="archive-tabs" role="tablist" aria-label="Archive devices">
+      <button role="tab" aria-selected="true" aria-controls="device-panel" id="tab-md" data-device="md">
+        <svg viewBox="0 0 52 38" aria-hidden="true"><rect x="2" y="2" width="48" height="34" rx="4"/><circle cx="34" cy="19" r="13"/><circle cx="34" cy="19" r="4"/><path d="M7 10h10v7H7zm0 15h10m-10 4h6"/></svg>
+        <span>MiniDisc</span>
+      </button>
+      <button role="tab" aria-selected="false" aria-controls="device-panel" id="tab-pager" data-device="pager" tabindex="-1">
+        <svg viewBox="0 0 52 38" aria-hidden="true"><rect x="2" y="5" width="48" height="29" rx="7"/><rect x="7" y="12" width="38" height="12" rx="2"/><path d="M30 29h5m5 0h5M9 29h4"/></svg>
+        <span>Pager</span>
+      </button>
+      <button role="tab" aria-selected="false" aria-controls="device-panel" id="tab-camera" data-device="camera" tabindex="-1">
+        <svg viewBox="0 0 52 38" aria-hidden="true"><rect x="2" y="6" width="48" height="29" rx="3"/><circle cx="30" cy="21" r="10"/><circle cx="30" cy="21" r="6"/><path d="M8 16v14m4-14v14M7 11h7m25 0h6M16 2h10"/></svg>
+        <span>Compact</span>
+      </button>
+      <span class="needle" aria-hidden="true"></span>
+    </nav>
+    <section class="device-panel" id="device-panel" role="tabpanel" aria-labelledby="tab-md">
+      <div class="record">
+        <div class="model">
+          <div class="index"><b aria-hidden="true"></b><span id="object-number">Object 001</span></div>
+          <h2 id="device-name">MD-01</h2>
+          <span id="device-category">Portable audio</span>
+        </div>
+        <table><caption class="sr">Archive record</caption><tbody id="device-facts"></tbody></table>
+      </div>
+      <div class="workbench">
+        <div class="device-stage" id="device-stage" role="img" aria-label="Silver MiniDisc player with separable illustrated layers">
+          <div class="device" data-art="md"></div>
+          <div class="device" data-art="pager" hidden></div>
+          <div class="device" data-art="camera" hidden></div>
+        </div>
+      </div>
+      <div class="device-controls">
+        <button id="power" aria-pressed="false">
+          <span class="rocker" aria-hidden="true"><span></span></span>
+          <span class="action">Power on</span>
+        </button>
+        <button id="explode" aria-pressed="false">
+          <span class="dial" aria-hidden="true"><span></span></span>
+          <span class="action">Take apart</span>
+        </button>
+      </div>
+      <div class="status">
+        <span id="view-state" role="status">Assembled</span>
+        <span id="device-message" role="status"></span>
+      </div>
+    </section>
+  </main>
+</div>
+<dialog class="modal credits" id="credits" aria-labelledby="credits-title">
+  <div class="modal-head"><button class="close-button" data-close aria-label="Close credits">×</button></div>
+  <div class="modal-body">
+    <h2 id="credits-title">Sources</h2>
+    <p>The <a href="https://teenage.engineering/products/tp-7" target="_blank" rel="noreferrer">TP–7 gallery by Teenage Engineering</a> inspired the single-object views and the way they slide into place. Earlier reference: <a href="https://www.siteinspire.com/website/3102-teenage-engineering-od-11" target="_blank" rel="noreferrer">OD-11 on Siteinspire</a>.</p>
+    <p>Original fictional devices and SVG illustrations by Cauce.</p>
+    <p>Local fonts and licenses: <a href="../../cats/templates/fonts/karla/OFL.txt">Karla</a> and <a href="../../cats/templates/fonts/spacemono/OFL.txt">Space Mono</a>.</p>
+  </div>
+</dialog>
+<noscript><p class="no-script">Enable JavaScript to inspect the devices.</p></noscript>
+</body>
+</html>

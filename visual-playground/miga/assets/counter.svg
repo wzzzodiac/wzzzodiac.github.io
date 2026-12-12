@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="490" viewBox="0 0 1240 490">
+<defs>
+ <path id="spark" d="M0 -21 Q1 -2 14 0 Q1 1 0 20 Q-2 2 -13 0 Q-1 -2 0 -21Z" fill="#ffb434" stroke="#ad2819" stroke-width="2.4" stroke-linejoin="round"/>
+ <path id="seed" d="M0 -8 Q4 1 1 8 Q-3 8 0 -8Z" fill="#c23421"/>
+ <g id="cherry">
+  <path d="M-5 -19 C-39 -33 -43 21 -10 28 C28 38 47 -26 10 -21 Q3 -16 -5 -19Z" fill="#ff978d"/>
+  <path d="M-10 -10 Q-1 -6 8 -12 M14 13Q23 3 21 -6 M-18 -9Q-25 -5 -23 2"/>
+ </g>
+</defs>
+<g fill="none" stroke="#b4281b" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+ <!-- Cherries and twining stems -->
+ <g transform="translate(905 124) rotate(9)">
+  <use href="#cherry" transform="translate(0 21) rotate(25)"/>
+  <use href="#cherry" transform="translate(68 2) rotate(-17)"/>
+  <path d="M2 12 Q32 -8 19 -67 M69 -7Q62 -39 17 -69 M14 -65L23 -71"/>
+  <path d="M18 -59Q-28 -81 -60 -35Q-8 -22 18 -59Z" fill="#ffd6bb"/>
+  <path d="M13 -57Q-15 -54 -40 -42 M-22 -37L-9 -52L-20 -58 M-39 -36L-29 -44L-33 -52"/>
+  <path d="M-40 7L-51 1 M-35 -1L-40 -11M104 -24L116 -34"/>
+ </g>
+ <!-- Piping bag with folded linen and a curl of icing -->
+ <g transform="translate(326 90) rotate(-14)">
+  <path d="M-33 -38L-54 -64L-49 -78L-38 -69L-32 -81L-20 -70L-16 -75L-20 -38Z" fill="#ffad9e"/>
+  <path d="M-26 -45L-33 -65M-32 -43L-44 -61"/>
+  <path d="M-32 -43 Q-65 3 27 61 L51 46 Q16 -43 -21 -48Z" fill="#fff6d8"/>
+  <path d="M-26 -40Q-31 -5 19 43 M-33 -20Q-37 -2 -17 17 M-16 -40Q10 -23 24 11"/>
+  <path d="M21 57L47 38L58 53L32 71Z M34 70L56 54L62 78L54 83Z" fill="#ffb395"/>
+  <path d="M-41 -42L-17 -53L-13 -45L-39 -34Z" fill="#ff978d"/>
+  <path d="M54 83 C67 100 46 109 40 95 C32 74 9 86 13 98 C20 126 78 110 74 85" stroke-width="4"/>
+  <path d="M-60 -9L-78 -17 M-58 -19L-65 -29 M-61 1L-70 2"/>
+ </g>
+ <path d="M460 229Q434 192 430 197Q426 202 460 229M455 239L417 232M470 213L457 185M749 249L769 211M758 260Q790 233 792 241Q794 245 758 260M764 269L794 266"/>
+ <path d="M68 314Q31 286 31 297Q32 304 68 314M66 329L37 331M1160 334Q1191 296 1194 307Q1196 313 1160 334M1168 344L1205 338"/>
+</g>
+<use href="#spark" transform="translate(191 128) rotate(-10) scale(1.13)"/>
+<use href="#spark" transform="translate(217 144) scale(.5)"/>
+<use href="#spark" transform="translate(404 66) rotate(15) scale(.75)"/>
+<use href="#spark" transform="translate(432 304) rotate(15) scale(.85)"/>
+<use href="#spark" transform="translate(787 160) rotate(-9) scale(.55)"/>
+<use href="#spark" transform="translate(835 240) rotate(9) scale(1.28)"/>
+<use href="#spark" transform="translate(1112 183) rotate(-6)"/>
+<use href="#spark" transform="translate(1140 156) scale(.54)"/>
+<use href="#seed" transform="translate(175 160) rotate(-20)"/>
+<use href="#seed" transform="translate(1060 131) rotate(53)"/>
+<use href="#seed" transform="translate(414 171) rotate(-34)"/>
+<use href="#seed" transform="translate(1170 233) rotate(28)"/>
+</svg>

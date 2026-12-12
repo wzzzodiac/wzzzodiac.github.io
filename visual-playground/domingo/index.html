@@ -1,11 +1,120 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1eee5"><meta name="description" content="A short photo journal for a slow morning in Lisbon."><title>Sunday | Visual Playground</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../worlds.css?v=20261212"><link rel="stylesheet" href="domingo.css?v=en-20261108"><script src="../worlds.js?v=en-20261108" defer></script><script src="domingo.js?v=en-20261108" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><div class="paper">
-<header><div class="topline"><span class="micro">A walking journal<br>No. 01 / Lisbon</span><div class="utility"><a href="../">← Collection</a><button class="motion-button" data-motion-toggle aria-pressed="true">Motion: on</button></div></div><h1>sunday<span aria-hidden="true">.</span></h1><nav aria-label="In this issue"><a href="#desvios">The detours ↓</a><span>38°43′ N · 9°08′ W</span></nav></header>
-<main id="main"><section class="opening" aria-labelledby="opening-title"><div class="opening-copy"><span class="micro">The walk / 01</span><h2 id="opening-title">Take your<br><em>time.</em></h2><button class="read-link" data-story="0">Follow the rails <span>↗</span></button><div class="margin-note"><span>09:41</span><p>The next one will do.</p></div></div><figure class="cover-photo"><button class="photo-button" data-story="0" aria-label="Open The next one will do"><img src="assets/tranvia.webp" width="1600" height="1064" alt="A yellow tram between Lisbon facades" fetchpriority="high"><span class="photo-index">01 / Street level ↗</span></button><figcaption>Photo by Aayush Gupta / Unsplash</figcaption></figure></section>
-<section class="detours" id="desvios" aria-labelledby="detours-title"><div class="section-heading"><h2 id="detours-title">Along the way.</h2></div><div class="photo-pair"><article><button class="photo-button" data-story="1" aria-label="Open The shadow climbs too"><img src="assets/escalera.webp" width="1600" height="2844" alt="Sunlight cuts across a stone staircase" loading="lazy"><span class="photo-index">02 / Look down ↗</span></button><h3>The shadow climbs too.</h3></article><article><button class="photo-button" data-story="2" aria-label="Open Just a wall"><img src="assets/fachada.webp" width="1600" height="2844" alt="A pink wall with steps and green railings" loading="lazy"><span class="photo-index">03 / Turn the corner ↗</span></button><h3>Just a wall.</h3></article></div></section>
-<section class="walk"><div><h2>Where<br><em>next?</em></h2></div><div><button class="round-button" id="choose-walk" aria-label="Pick a detour">↗</button><p id="walk-result" role="status">Pick a detour</p><button class="read-link" id="open-walk" hidden>Open the detour ↗</button></div></section></main>
-<footer class="site-foot"><span>SUNDAY</span><div class="links"><button class="credits-button" data-modal="credits">Photos and references</button><a href="../">Back to the collection ↗</a></div></footer></div>
-<dialog class="modal story" id="story" aria-labelledby="story-title"><div class="modal-head"><span class="micro" id="story-number">Walk / 01</span><button class="close-button" data-close aria-label="Close the walk">×</button></div><img id="story-image" src="assets/tranvia.webp" alt="" width="1600" height="1064"><div class="modal-body"><h2 id="story-title">The next one will do.</h2><p id="story-copy">We could get on. Or stay here and watch the wires draw across the sky.</p><div class="story-actions"><span id="story-credit">Aayush Gupta / Unsplash</span><button id="next-story">Another detour →</button></div></div></dialog>
-<dialog class="modal credits" id="credits" aria-labelledby="credits-title"><div class="modal-head"><button class="close-button" data-close aria-label="Close credits">×</button></div><div class="modal-body"><h2 id="credits-title">The sources.</h2><p>Editorial reference: <a href="https://readcereal.com/" target="_blank" rel="noreferrer">Cereal</a>, by Rich Stapleton / Studio Faculty, via <a href="https://www.siteinspire.com/websites/category/magazines" target="_blank" rel="noreferrer">Siteinspire</a>.</p><p>Photos: <a href="https://unsplash.com/photos/ljhCEaHYWJ8" target="_blank" rel="noreferrer">Aayush Gupta, tram</a>; <a href="https://unsplash.com/photos/xDV6YuFBkAo" target="_blank" rel="noreferrer">Aleksandr Zaitsev, stairs</a> and <a href="https://unsplash.com/photos/6_gise_o3A4" target="_blank" rel="noreferrer">facade</a>. <a href="https://unsplash.com/license" target="_blank" rel="noreferrer">Unsplash License</a>.</p><p>Design and code: Cauce. Bodoni Moda and Space Mono under <a href="../../cats/templates/fonts/bodonimoda/OFL.txt">OFL licenses</a>.</p></div></dialog>
-<noscript><p class="noscript">JavaScript opens the photo stories. The photographs remain visible without it.</p></noscript></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffc53d">
+  <meta name="description" content="A Sunday morning in Lisbon, in three photographs.">
+  <title>Sunday in Lisbon | Visual Playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="domingo.css?v=lisbon-1">
+  <script src="../worlds.js?v=en-20261108" defer></script>
+  <script src="domingo.js?v=lisbon-1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="route" aria-label="Photographs">
+    <a class="tram" href="#inicio" aria-label="Sunday in Lisbon, back to top">
+      <svg viewBox="0 0 34 44" width="32" height="42" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true">
+        <path d="M17 9 10 5 17 1 24 5 17 9M6 10h22l3 5v18l-3 3H6l-3-3V15zM4 15h26M4 26h26M12 15v11m10-11v11M10 36l-5 7m19-7 5 7M7 40h20"/>
+        <circle cx="17" cy="31" r="2" fill="currentColor"/>
+      </svg>
+    </a>
+    <div class="stops">
+      <a href="#inicio" aria-current="location" aria-label="01 Tram">01</a>
+      <a href="#desvios" aria-label="02 Stairs">02</a>
+      <a href="#muro" aria-label="03 Wall">03</a>
+    </div>
+    <a class="down" href="#walk" aria-label="Pick a detour">↓</a>
+  </nav>
+
+  <main id="main">
+    <section class="cover" id="inicio" aria-labelledby="title">
+      <button class="photo" data-story="0" aria-label="Open The next one will do">
+        <img src="assets/tranvia.webp" width="1600" height="1064" alt="A yellow tram between Lisbon facades" fetchpriority="high">
+      </button>
+      <header>
+        <a href="../">← Collection</a>
+        <button data-motion-toggle aria-pressed="true">Motion: on</button>
+        <button data-modal="credits">Credits</button>
+      </header>
+      <div class="masthead">
+        <h1 id="title">Sun<em>day</em><span aria-hidden="true">.</span></h1>
+      </div>
+      <div class="issue">
+        <span>Lisbon, Portugal</span>
+        <time datetime="09:41">09:41</time>
+      </div>
+      <h2><button data-story="0">The next one will do. <span aria-hidden="true">↗</span></button></h2>
+      <a class="next" href="#desvios" aria-label="Next photograph">↓</a>
+    </section>
+
+    <section class="spread stairs" id="desvios" aria-labelledby="stairs-title">
+      <button class="photo" data-story="1" aria-label="Open The shadow climbs too">
+        <img src="assets/escalera.webp" width="1600" height="2844" alt="Sunlight cuts across a stone staircase" loading="lazy">
+      </button>
+      <div class="caption">
+        <span class="folio">02</span>
+        <h2 id="stairs-title">The <em>shadow</em><br> climbs too.</h2>
+        <button class="read" data-story="1">Read story <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="spread wall" id="muro" aria-labelledby="wall-title">
+      <button class="photo" data-story="2" aria-label="Open Just a wall">
+        <img src="assets/fachada.webp" width="1600" height="2844" alt="A pink wall with steps and green railings" loading="lazy">
+      </button>
+      <div class="caption">
+        <span class="folio">03</span>
+        <h2 id="wall-title">Just <em>a</em><br> wall.</h2>
+        <button class="read" data-story="2">Read story <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <footer id="walk">
+      <div class="pick">
+        <button id="choose-walk">Pick a detour <span aria-hidden="true">↻</span></button>
+        <p id="walk-result" role="status"></p>
+        <button class="read" id="open-walk" hidden>Open story ↗</button>
+      </div>
+      <div class="links">
+        <button data-modal="credits">Photos and references</button>
+        <a href="#inicio">Back to top ↑</a>
+        <a href="../">Collection ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="story" aria-labelledby="story-title">
+    <button class="close" data-close aria-label="Close story">×</button>
+    <figure>
+      <img id="story-image" src="assets/tranvia.webp" alt="" width="1600" height="1064">
+      <figcaption id="story-credit"></figcaption>
+    </figure>
+    <div class="story-page">
+      <span id="story-number"></span>
+      <div aria-live="polite">
+        <h2 id="story-title"></h2>
+        <p id="story-copy"></p>
+      </div>
+      <button id="next-story" class="read">Next story →</button>
+    </div>
+  </dialog>
+  <dialog id="credits" aria-labelledby="credits-title">
+    <button class="close" data-close aria-label="Close credits">×</button>
+    <h2 id="credits-title">Credits</h2>
+    <h3>Photographs</h3>
+    <p>Aayush Gupta / <a href="https://unsplash.com/photos/ljhCEaHYWJ8" target="_blank" rel="noreferrer">Tram</a><br>
+      Aleksandr Zaitsev / <a href="https://unsplash.com/photos/xDV6YuFBkAo" target="_blank" rel="noreferrer">Stairs</a>, <a href="https://unsplash.com/photos/6_gise_o3A4" target="_blank" rel="noreferrer">Wall</a><br>
+      <a href="https://unsplash.com/license" target="_blank" rel="noreferrer">Unsplash License</a></p>
+    <h3>Editorial references</h3>
+    <p><a href="https://therootedjournal.com/" target="_blank" rel="noreferrer">The Rooted Journal</a> via <a href="https://www.siteinspire.com/website/13133-the-rooted-journal" target="_blank" rel="noreferrer">Siteinspire</a><br>
+      <a href="https://readcereal.com/" target="_blank" rel="noreferrer">Cereal</a> by Rich Stapleton / Studio Faculty via <a href="https://www.siteinspire.com/websites/category/magazines" target="_blank" rel="noreferrer">Siteinspire</a></p>
+    <h3>Type licenses</h3>
+    <p><a href="../../cats/templates/fonts/bodonimoda/OFL.txt">Bodoni Moda</a> / <a href="../../cats/templates/fonts/spacemono/OFL.txt">Space Mono</a></p>
+    <h3>Design and code</h3>
+    <p>Cauce</p>
+  </dialog>
+  <noscript>Enable JavaScript for stories and credits.</noscript>
+</body>
+</html>

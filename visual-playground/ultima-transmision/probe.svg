@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 374" fill="none">
+ <defs>
+  <linearGradient id="alloy" x2=".42" y2="1"><stop stop-color="#fffddf"/><stop offset=".22" stop-color="#ffd4a2"/><stop offset=".4" stop-color="#8f8985"/><stop offset=".57" stop-color="#343943"/><stop offset=".64" stop-color="#98959d"/><stop offset="1" stop-color="#161c2b"/></linearGradient>
+  <linearGradient id="ceramic" x2=".55" y2="1"><stop stop-color="#fff5c3"/><stop offset=".3" stop-color="#d8cbb7"/><stop offset=".75" stop-color="#6e6f79"/><stop offset="1" stop-color="#282f3e"/></linearGradient>
+  <linearGradient id="foil" x2=".7" y2=".45"><stop stop-color="#fcce79"/><stop offset=".18" stop-color="#a44a10"/><stop offset=".39" stop-color="#ffbf51"/><stop offset=".6" stop-color="#9d5016"/><stop offset="1" stop-color="#3b241b"/></linearGradient>
+  <linearGradient id="cell" x2=".2" y2="1"><stop stop-color="#7a96c6"/><stop offset=".24" stop-color="#324b7d"/><stop offset=".72" stop-color="#17294b"/><stop offset="1" stop-color="#0d1933"/></linearGradient>
+  <pattern id="grid" width="16" height="9.5" patternUnits="userSpaceOnUse"><rect width="15" height="9" stroke="#92b5cf" stroke-width=".6"/><path d="M8 0v9" stroke="#bb8e65" stroke-width=".55"/></pattern>
+  <pattern id="facets" width="36" height="28" patternUnits="userSpaceOnUse">
+   <path d="M0 0h36L21 8 4 25Z" fill="#ffb238" opacity=".55"/><path d="M6 22 21 8l15 19Z" fill="#28190c" opacity=".56"/><path d="m0 1 17 10 4-3 15 18M10 28l9-15" stroke="#ffdb7c" opacity=".6" stroke-width="1.6"/>
+  </pattern>
+  <g id="wing">
+   <path d="M-19 0h185" stroke="#101c30" stroke-width="15"/>
+   <path d="M-18 -3h185" stroke="url(#alloy)" stroke-width="7"/>
+   <g transform="translate(18 -49) skewX(-17)" stroke="#0c1729">
+    <rect x="-2" y="-2" width="179" height="102" fill="#192033"/>
+    <rect width="176" height="95" fill="url(#cell)"/><rect width="176" height="95" fill="url(#grid)" stroke="#b48a65" stroke-width="2"/>
+    <path d="M48 0v95M88 0v95M128 0v95" stroke="#10161e" stroke-width="6"/><path d="M46 0v95M86 0v95M126 0v95" stroke="#bfa88b" stroke-width="1.6"/>
+    <path d="M-2 95V-2h179" stroke="#f3c58f" stroke-width="2"/>
+   </g>
+   <rect x="-24" y="-9" width="23" height="18" rx="3" fill="url(#alloy)"/>
+  </g>
+ </defs>
+ <g transform="translate(330 214) rotate(-23)">
+  <use href="#wing" transform="translate(78 0)"/>
+  <use href="#wing" transform="translate(-79 0) rotate(180)"/>
+  <g stroke="url(#alloy)" stroke-width="4">
+   <path d="M-71 21 -156 69 -244 82M-36 45l-62 62-49 14M34 -36l76-53h134M53 22l52 67h104"/>
+   <path d="M-157 69 -219 48M17 37v100M20 88l34 47" stroke-width="2"/>
+  </g>
+  <g fill="#e1ae77"><circle cx="-244" cy="82" r="3"/><circle cx="244" cy="-89" r="3"/><circle cx="209" cy="89" r="2.5"/></g>
+  <path d="m-73-40 41-28 97 6 23 25-6 69-30 30-93-2-36-26Z" fill="url(#foil)" stroke="#271e19" stroke-width="3"/>
+  <path d="m-73-40 41-28 97 6 23 25-6 69-30 30-93-2-36-26Z" fill="url(#facets)"/>
+  <path d="m-73-40 99-2 39-20m-39 20-3 76-64 26m64-26 29 28M-75 34l99 0 59-4" stroke="#372920" stroke-width="5"/>
+  <path d="m-74-43 99-2 38-20M24-45l-2 76" stroke="#ffd38d" stroke-width="2"/>
+  <g fill="url(#alloy)" stroke="#151b23" stroke-width="2">
+   <rect x="34" y="-29" width="44" height="49" rx="3"/>
+   <rect x="-64" y="12" width="40" height="28"/>
+   <path d="m-50 47 28-14 40 8-8 22-50 1Z"/>
+   <circle cx="56" cy="-5" r="16"/><circle cx="56" cy="-5" r="12" fill="#132134"/>
+   <circle cx="53" cy="-8" r="6" fill="#70cae1"/>
+  </g>
+  <path d="M-48 21h19m-19 6h19m-19 6h19M-11 60l-6 31 27 9-9-44" stroke="#151920" stroke-width="4"/>
+  <g transform="translate(-23 -22) rotate(-31)">
+   <path d="M-15 5V-84h30V5" fill="url(#alloy)"/>
+   <path d="M-86-83Q-2 57 86-83" fill="url(#ceramic)" stroke="#292731" stroke-width="2"/>
+   <ellipse rx="86" ry="33" cy="-83" fill="#c6a785" stroke="#fbe8c5" stroke-width="4"/>
+   <ellipse rx="79" ry="29" cy="-83" fill="url(#ceramic)"/>
+   <ellipse rx="53" ry="17" cy="-83" stroke="#b3a896"/>
+   <path d="M-76-68 0-151 77-68M2-150v84M-21-19l-23-29M20-18l23-30" stroke="#252934" stroke-width="3"/>
+   <path d="M-74-68 0-151 76-68" stroke="#fff0d6" stroke-width="1.6"/>
+   <rect x="-8" y="-158" width="16" height="21" fill="url(#foil)" stroke="#201e20" stroke-width="2"/>
+   <path d="M0-158v-24" stroke="#f4d0a1" stroke-width="2"/>
+  </g>
+ </g>
+</svg>

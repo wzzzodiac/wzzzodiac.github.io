@@ -1,9 +1,84 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5dce2"><meta name="description" content="Crumb, an imaginary patisserie with a size problem."><title>Crumb | Visual Playground</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../worlds.css?v=20261212"><link rel="stylesheet" href="miga.css?v=en-20261108"><script src="../worlds.js?v=en-20261108" defer></script><script src="miga.js?v=20261212" defer></script></head><body><a class="skip" href="#main">Skip to content</a><div class="bakery">
-<header class="bakery-head"><a class="small-logo" href="#main">crumb<span>®</span></a><span class="micro">Imaginary patisserie</span><div class="utility"><a href="../">← Collection</a><button class="motion-button" data-motion-toggle aria-pressed="true">Motion: on</button></div></header>
-<main id="main"><section class="pastry-hero" aria-labelledby="hero-title"><div class="big-logo" aria-hidden="true">crumb</div><div class="hero-copy"><h1 id="hero-title">We got<br><em>carried away.</em></h1><a class="taste-link" href="#vitrina">Let me try <span>↘</span></a></div><div class="hero-pastry"><img src="assets/merengue.webp" width="1000" height="1222" alt="An enormous toasted meringue with pink cream on a pedestal" fetchpriority="high"><span class="pastry-seal" aria-hidden="true">SWEET<br>EXCESS<br>✳</span></div></section>
-<section id="vitrina" class="showcase" aria-labelledby="showcase-title"><div class="showcase-head"><h2 id="showcase-title">A little<br><em>more.</em></h2><p>Pick up to six pastries.</p></div><div class="pastries"><article class="pastry-card"><div class="pastry-image"><img src="assets/merengue.webp" width="1000" height="1222" alt="Meringue with pink cream" loading="lazy"><span class="pastry-number">01</span></div><div class="pastry-title"><h3>Giant<br>meringue</h3><button data-add="merengue" aria-label="Add meringue to the tray">+</button></div><details><summary>What is inside?</summary><p>Toasted meringue, pink cream and too much confidence.</p></details></article>
-<article class="pastry-card"><div class="pastry-image"><img src="assets/croissant.webp" width="1000" height="1250" alt="An orbital croissant with cream and a raspberry" loading="lazy"><span class="pastry-number">02</span></div><div class="pastry-title"><h3>Orbital<br>croissant</h3><button data-add="croissant" aria-label="Add croissant to the tray">+</button></div><details><summary>What is inside?</summary><p>Flaky pastry, raspberry and one extra turn.</p></details></article>
-<article class="pastry-card"><div class="pastry-image"><img src="assets/tarta.webp" width="1000" height="1250" alt="An upside-down tart on a mound of pink cream" loading="lazy"><span class="pastry-number">03</span></div><div class="pastry-title"><h3>Upside-down<br>tart</h3><button data-add="tarta" aria-label="Add tart to the tray">+</button></div><details><summary>What is inside?</summary><p>Cream, fruit and a crust doing its own thing.</p></details></article></div></section>
-<section class="tray-section" id="bandeja" aria-labelledby="tray-title"><div><h2 id="tray-title">Your <em>cravings.</em></h2><p id="tray-status" role="status">0 / 6</p><button class="save-tray" id="save-tray" disabled>Save PNG ↗</button><p class="tray-note">Reloading clears the tray.</p></div><div class="tray"><div class="tray-rim"><div class="tray-slots" id="tray-slots" aria-label="Tray, zero pastries"><span class="empty-tray">Empty tray</span></div></div><div class="tray-counts" aria-label="Remove pastries"><button data-remove="merengue" disabled aria-label="Remove one meringue">Meringue <span id="count-merengue">0</span> −</button><button data-remove="croissant" disabled aria-label="Remove one croissant">Croissant <span id="count-croissant">0</span> −</button><button data-remove="tarta" disabled aria-label="Remove one tart">Tart <span id="count-tarta">0</span> −</button></div></div></section></main>
-<footer class="site-foot"><span>CRUMB</span><div class="links"><button class="credits-button" data-modal="credits">Design ingredients</button><a href="../">Back to the collection ↗</a></div></footer></div>
-<dialog class="modal credits" id="credits" aria-labelledby="credits-title"><div class="modal-head"><button class="close-button" data-close aria-label="Close credits">×</button></div><div class="modal-body"><h2 id="credits-title">Behind the sugar.</h2><p>Reference: <a href="https://pasticceriaverona.it/" target="_blank" rel="noreferrer">Pasticceria Adami</a>, by <a href="https://www.e-t.studio/works/adami" target="_blank" rel="noreferrer">ET Studio</a>.</p><p>Pastry images: imagegen for Crumb. Design and code: Cauce. Bodoni Moda and Space Mono under <a href="../../cats/templates/fonts/bodonimoda/OFL.txt">OFL licenses</a>.</p></div></dialog><noscript><p class="no-script">Enable JavaScript to build a tray. You can still browse the counter without it.</p></noscript></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff0d6">
+  <meta name="description" content="Build a tray of up to six pastries and save it as a PNG.">
+  <title>Crumb | Visual Playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../worlds.css?v=20261212">
+  <link rel="stylesheet" href="miga.css?v=counter1">
+  <script src="../worlds.js?v=en-20261108" defer></script>
+  <script src="miga.js?v=counter1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="awning" aria-hidden="true"></div>
+<main id="main">
+  <a class="back" href="../">← Collection</a>
+  <button class="motion-button" data-motion-toggle aria-pressed="true">Motion: on</button>
+  <h1>
+    <span class="sr">Crumb</span>
+    <svg class="logo" viewBox="0 0 472 165" aria-hidden="true" fill="currentColor">
+      <!-- Original brush lettering. -->
+
+      <path fill-rule="evenodd" d="M110 49C142 7 82 13 52 68C20 126 63 154 115 85Q128 75 124 90C82 154 6 159 8 103C10 58 67 6 110 7C160 8 131 68 99 68C75 68 87 30 110 28C94 43 98 57 110 49Z"/>
+      <path d="M100 119L126 56Q130 48 152 51L144 72C172 37 200 44 175 78Q160 100 197 72L201 79C176 107 141 103 154 77Q159 63 147 76Q137 86 128 114Q125 123 100 119Z"/>
+      <path d="M201 53L223 51C219 67 190 120 211 102Q223 90 238 53L262 51L242 97C238 110 246 105 265 82L271 86C260 107 229 132 221 112Q219 107 222 99C192 135 166 122 182 91Z"/>
+      <path d="M249 115L275 53L298 51L291 71C314 44 337 44 330 68C350 44 378 45 365 75L354 99C350 112 363 101 379 81L384 88C359 125 320 132 330 100L341 73Q343 63 330 79Q321 91 312 115L288 117L307 73Q309 64 299 76Q288 88 276 115Z"/>
+      <path fill-rule="evenodd" d="M373 80Q391 35 405 12Q417 7 433 9L400 68C425 42 457 46 437 86Q451 85 461 74Q466 71 464 79Q451 96 431 96C404 129 352 132 373 80ZM398 84C380 122 410 108 417 92Q405 85 420 75C430 57 405 65 398 84Z"/>
+      <path d="M88 147Q210 104 415 137Q432 141 417 144Q230 122 95 158Q80 159 88 147Z"/>
+    </svg>
+  </h1>
+  <section id="vitrina" aria-label="Pastry counter">
+    <img class="doodles" src="assets/counter.svg" width="1240" height="490" alt="">
+    <p class="hint">Drag or tap
+      <svg viewBox="0 0 75 54" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 5Q2 40 63 44M50 33L66 44L47 50"/>
+      </svg>
+    </p>
+    <article class="pastry roll">
+      <button data-add="croissant" aria-label="Add orbital croissant to the tray">
+        <img src="assets/croissant.webp" width="1000" height="1250" draggable="false" alt="Croissant with pink cream and a raspberry"><span aria-hidden="true">+</span>
+      </button>
+      <details name="ingredients"><summary>Orbital croissant</summary><p>Flaky pastry, raspberry and cream.</p></details>
+    </article>
+    <article class="pastry swirl">
+      <button data-add="merengue" aria-label="Add giant meringue to the tray">
+        <img src="assets/merengue.webp" width="1000" height="1222" draggable="false" alt="Toasted meringue with pink cream on a pedestal"><span aria-hidden="true">+</span>
+      </button>
+      <details name="ingredients"><summary>Giant meringue</summary><p>Toasted meringue and pink cream.</p></details>
+    </article>
+    <article class="pastry tart">
+      <button data-add="tarta" aria-label="Add upside-down tart to the tray">
+        <img src="assets/tarta.webp" width="1000" height="1250" draggable="false" alt="Upside-down raspberry tart on pink cream"><span aria-hidden="true">+</span>
+      </button>
+      <details name="ingredients"><summary>Upside-down tart</summary><p>Raspberries, cream and a pastry shell.</p></details>
+    </article>
+  </section>
+  <section id="bandeja" aria-labelledby="tray-title">
+    <div class="count"><h2 id="tray-title">Your tray</h2><span id="tray-status" role="status">0 / 6</span></div>
+    <div class="tray">
+      <div id="tray-slots" role="group" aria-label="Tray, zero pastries"></div>
+    </div>
+    <button id="save-tray" disabled>Save PNG ↗</button>
+  </section>
+  <footer>
+    <button class="credits-button" data-modal="credits">Credits</button>
+    <span>Reloading clears the tray.</span>
+  </footer>
+</main>
+<dialog class="modal credits" id="credits" aria-labelledby="credits-title">
+  <div class="modal-head"><button class="close-button" data-close aria-label="Close credits">×</button></div>
+  <div class="modal-body">
+    <h2 id="credits-title">Crumb</h2>
+    <p>Illustrated café inspiration from <a href="https://catcafe.juliaartstudio.com/" target="_blank" rel="noreferrer">Loaf &amp; Purr</a> by Julia Art Studio.</p>
+    <p>Original pastry direction inspired by <a href="https://pasticceriaverona.it/" target="_blank" rel="noreferrer">Pasticceria Adami</a> by <a href="https://www.e-t.studio/works/adami" target="_blank" rel="noreferrer">ET Studio</a>.</p>
+    <p>Pastry images made with imagegen for Crumb. Lettering, drawings and code by Cauce.</p>
+    <p>Local fonts under the SIL Open Font License include <a href="../../cats/templates/fonts/bodonimoda/OFL.txt">Bodoni Moda</a> and <a href="../../cats/templates/fonts/karla/OFL.txt">Karla</a>.</p>
+  </div>
+</dialog>
+<noscript><p class="no-script">Enable JavaScript to build a tray.</p></noscript>
+</body>
+</html>
